@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7e5e2">
+<title>GenZ World ♡</title>
+<style>
+:root{--ink:#49383d;--muted:#8b747b;--pink:#c47f8c;--pale:#f7e5e2;--cream:#fffaf7;--line:#f0dedb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+.top{background:linear-gradient(120deg,#f6e3e0,#fdf1eb);padding:22px 5vw 18px;border-bottom:1px solid var(--line)}
+.top-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:Georgia,serif;font-size:27px;font-weight:bold}.brand span{color:var(--pink)}
+.tagline{font-size:12px;color:var(--muted);letter-spacing:1.3px;margin-top:5px}
+.pill{border:1px solid #e7c9c9;border-radius:30px;background:#fff9;padding:9px 14px;color:#805b65;font-size:12px}
+.wrap{max-width:1100px;margin:24px auto;padding:0 18px 45px;display:grid;grid-template-columns:210px 1fr;gap:24px}
+nav{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;height:max-content;position:sticky;top:15px}
+.navbtn{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;padding:13px 12px;border-radius:12px;color:var(--muted);text-align:left;margin:3px 0}
+.navbtn.active,.navbtn:hover{background:#fbefed;color:#9e5f6d}.navbtn b{font-size:18px;width:22px;text-align:center}
+main{min-width:0}.hero{background:#f5e2df;border-radius:22px;padding:28px;margin-bottom:18px;position:relative;overflow:hidden}
+.hero:after{content:"✿";position:absolute;right:25px;top:0;font-size:105px;color:#e6c5c3;opacity:.65}
+.eyebrow{font-size:11px;letter-spacing:2px;color:#a66d78;font-weight:700}
+h1,h2,h3,p{margin-top:0}.hero h1{font:36px Georgia,serif;max-width:490px;margin:12px 0}.hero p{color:#806a70;max-width:480px;line-height:1.6;margin-bottom:0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:24px 2px 13px}.section-head h2{font:25px Georgia,serif;margin:0}.sub{font-size:13px;color:var(--muted);margin-top:5px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.tile,.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px}
+.tile .emoji{font-size:27px}.tile h3{font:20px Georgia,serif;margin:12px 0 6px}.tile p{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+.btn{border:0;border-radius:30px;padding:11px 16px;background:var(--pink);color:#fff;font-weight:600;font-size:13px}
+.btn.secondary{background:#f8ecea;color:#915d68}.btn.ghost{background:#fff;border:1px solid var(--line);color:#805f68}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.page{display:none}.page.active{display:block}
+.panel{margin-bottom:14px}.panel h3{font:22px Georgia,serif;margin-bottom:7px}
+.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:var(--muted);font-weight:600}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fffdfc;color:var(--ink);outline:none}
+textarea{min-height:95px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:#ce929c}
+.items{display:grid;gap:10px}.item{padding:14px;border:1px solid var(--line);border-radius:14px;background:#fffdfc}.item strong{font-family:Georgia,serif;font-size:17px}.item small{display:block;color:var(--muted);margin-top:5px;white-space:pre-wrap;line-height:1.5}
+.empty{padding:25px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #e8cfd0;border-radius:15px;font-size:13px}
+.notice{background:#fff5e8;border:1px solid #f0dfc5;color:#806b4e;border-radius:14px;padding:13px;font-size:12px;line-height:1.55;margin-bottom:15px}
+.profileline{display:flex;align-items:center;gap:13px}.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#f5e2df;font-size:25px}
+footer{text-align:center;color:#a18a8e;font-size:11px;padding:20px}
+@media(max-width:700px){.wrap{grid-template-columns:1fr;margin-top:15px;gap:14px}nav{position:static;display:flex;overflow-x:auto;padding:7px;gap:3px}.navbtn{width:auto;white-space:nowrap;padding:10px;font-size:12px}.navbtn b{width:auto}.hero{padding:23px}.hero h1{font-size:30px}.hero:after{right:8px;font-size:72px}.grid{gap:9px}.tile{padding:15px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.tagline{font-size:10px}.pill{font-size:10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div><div class="brand">GenZ World <span>♡</span></div><div class="tagline">YOUR SPACE. YOUR PEOPLE. YOUR MEMORIES.</div></div><div class="pill">✿ made for your little world</div></div></header>
+<div class="wrap">
+<nav aria-label="Main navigation">
+<button class="navbtn active" data-page="home"><b>⌂</b> Home</button>
+<button class="navbtn" data-page="spaces"><b>♡</b> My spaces</button>
+<button class="navbtn" data-page="memories"><b>▧</b> Memories</button>
+<button class="navbtn" data-page="diary"><b>✎</b> Diary</button>
+<button class="navbtn" data-page="reminders"><b>◷</b> Reminders</button>
+<button class="navbtn" data-page="profile"><b>☻</b> Profile</button>
+</nav>
+<main>
+<section class="page active" id="home">
+<div class="hero"><div class="eyebrow">A WORLD MADE FOR YOU ✨</div><h1>Every connection has a story.</h1><p>A little corner to celebrate your people, collect moments and express yourself — at your own pace.</p></div>
+<div class="section-head"><div><h2>Find your little corner</h2><div class="sub">Choose what you want to create today.</div></div></div>
+<div class="grid">
+<div class="tile"><div class="emoji">♡</div><h3>Couples</h3><p>A shared space for notes, plans and favourite moments.</p><div class="actions"><button class="btn secondary" onclick="go('spaces')">Explore</button></div></div>
+<div class="tile"><div class="emoji">✿</div><h3>Friendships</h3><p>Keep your group memories and little traditions together.</p><div class="actions"><button class="btn secondary" onclick="go('spaces')">Explore</button></div></div>
+<div class="tile"><div class="emoji">📖</div><h3>My diary</h3><p>A personal journal for thoughts you want to write down.</p><div class="actions"><button class="btn secondary" onclick="go('diary')">Write</button></div></div>
+<div class="tile"><div class="emoji">✧</div><h3>Memories</h3><p>Save little moments with a title and a note.</p><div class="actions"><button class="btn secondary" onclick="go('memories')">Add memory</button></div></div>
+</div>
+</section>
+<section class="page" id="spaces">
+<div class="section-head"><div><h2>My spaces ♡</h2><div class="sub">Create separate spaces for the people in your world.</div></div></div>
+<div class="notice">Demo mode: spaces are only labels on this device. No other person can join yet, and this is not a secure shared account system.</div>
+<div class="panel"><h3>Create a space</h3><div class="field"><label for="spaceName">Space name</label><input id="spaceName" placeholder="e.g. The chaos crew"></div><div class="field"><label for="spaceType">Type</label><select id="spaceType"><option>Friends</option><option>Couples</option><option>Family</option><option>Just me</option></select></div><button class="btn" onclick="addSpace()">＋ Create space</button></div>
+<div id="spaceList" class="items"></div>
+</section>
+<section class="page" id="memories">
+<div class="section-head"><div><h2>Memory garden ✧</h2><div class="sub">Collect the moments you want to remember.</div></div></div>
+<div class="notice">For this prototype, add text memories only. Do not add private photos, intimate information, passwords or health details. Entries are stored only in this browser and are not protected like a private online account.</div>
+<div class="panel"><h3>Add a memory</h3><div class="field"><label for="memoryTitle">Title</label><input id="memoryTitle" placeholder="A day worth remembering"></div><div class="field"><label for="memoryNote">Your note</label><textarea id="memoryNote" placeholder="What made this moment special?"></textarea></div><button class="btn" onclick="addEntry('memory')">Save memory</button></div>
+<div id="memoryList" class="items"></div>
+</section>
+<section class="page" id="diary">
+<div class="section-head"><div><h2>My little diary 📖</h2><div class="sub">A quiet space to put your thoughts into words.</div></div></div>
+<div class="notice">This is a local demo, not a confidential diary service. Avoid writing anything highly personal or sensitive here.</div>
+<div class="panel"><h3>Today's page</h3><div class="field"><label for="diaryTitle">Entry title</label><input id="diaryTitle" placeholder="Today felt like..."></div><div class="field"><label for="diaryNote">Write your thoughts</label><textarea id="diaryNote" placeholder="Start wherever you like..."></textarea></div><button class="btn" onclick="addEntry('diary')">Save diary entry</button></div>
+<div id="diaryList" class="items"></div>
+</section>
+<section class="page" id="reminders">
+<div class="section-head"><div><h2>Little reminders ◷</h2><div class="sub">Keep track of dates that matter to you.</div></div></div>
+<div class="panel"><h3>Add a reminder</h3><div class="field"><label for="reminderTitle">What should you remember?</label><input id="reminderTitle" placeholder="Project deadline, birthday..."></div><div class="field"><label for="reminderDate">Date</label><input id="reminderDate" type="date"></div><button class="btn" onclick="addReminder()">Add reminder</button></div>
+<div id="reminderList" class="items"></div>
+</section>
+<section class="page" id="profile">
+<div class="section-head"><div><h2>Your profile ☻</h2><div class="sub">Make this little space feel like you.</div></div></div>
+<div class="panel"><div class="profileline"><div class="avatar">🌷</div><div><h3 id="profileHeading">Hello, sunshine!</h3><small style="color:var(--muted)">Your demo profile</small></div></div><div class="field"><label for="displayName">Display name</label><input id="displayName" placeholder="Choose a nickname"></div><div class="field"><label for="bio">A little about you</label><textarea id="bio" placeholder="Music, books, sunsets..."></textarea></div><button class="btn" onclick="saveProfile()">Save profile</button></div>
+<div class="panel"><h3>Privacy & safety</h3><p style="color:var(--muted);font-size:13px;line-height:1.6">This prototype does not have real accounts, cloud sync, encryption, user-to-user sharing, blocking or reporting. Those must be built and independently tested before a public launch.</p><button class="btn ghost" onclick="clearDemo()">Clear demo data on this device</button></div>
+</section>
+<footer>GenZ World ♡ &nbsp;·&nbsp; A prototype, not a public social network yet.</footer>
+</main></div>
+<script>
+const KEY='genzworld_demo_v1';
+let data={spaces:[],memories:[],diary:[],reminders:[],profile:{name:'',bio:''}};
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved)data={...data,...saved}}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('Could not save in this browser.')}} 
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===page));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));window.scrollTo({top:0,behavior:'smooth'});render()}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderList(id,arr,kind){const el=document.getElementById(id);if(!arr.length){el.innerHTML='<div class="empty">Nothing here yet — your first one can go here ♡</div>';return}el.innerHTML=arr.map((x,i)=>`<div class="item"><strong>${esc(x.title||x.name)}</strong><small>${esc(x.note||x.type||x.date||'')}</small><div class="actions"><button class="btn ghost" onclick="removeItem('${kind}',${i})">Delete</button></div></div>`).join('')}
+function render(){renderList('spaceList',data.spaces,'spaces');renderList('memoryList',data.memories,'memories');renderList('diaryList',data.diary,'diary');renderList('reminderList',data.reminders,'reminders');document.getElementById('displayName').value=data.profile.name||'';document.getElementById('bio').value=data.profile.bio||'';document.getElementById('profileHeading').textContent=data.profile.name?'Hello, '+data.profile.name+'!':'Hello, sunshine!'}
+function addSpace(){const name=document.getElementById('spaceName').value.trim(),type=document.getElementById('spaceType').value;if(!name)return alert('Add a name for your space.');data.spaces.unshift({name,type});document.getElementById('spaceName').value='';persist();render()}
+function addEntry(kind){const prefix=kind==='memory'?'memory':'diary',title=document.getElementById(prefix+'Title').value.trim(),note=document.getElementById(prefix+'Note').value.trim();if(!title||!note)return alert('Please add a title and a note.');data[kind==='memory'?'memories':'diary'].unshift({title,note,date:new Date().toLocaleDateString()});document.getElementById(prefix+'Title').value='';document.getElementById(prefix+'Note').value='';persist();render()}
+function addReminder(){const title=document.getElementById('reminderTitle').value.trim(),date=document.getElementById('reminderDate').value;if(!title||!date)return alert('Add a reminder and choose a date.');data.reminders.unshift({title,date});document.getElementById('reminderTitle').value='';document.getElementById('reminderDate').value='';persist();render()}
+function removeItem(kind,i){if(!confirm('Delete this item?'))return;data[kind].splice(i,1);persist();render()}
+function saveProfile(){data.profile={name:document.getElementById('displayName').value.trim(),bio:document.getElementById('bio').value.trim()};persist();render();alert('Demo profile saved on this device.')}
+function clearDemo(){if(!confirm('Clear all GenZ World demo data saved in this browser?'))return;data={spaces:[],memories:[],diary:[],reminders:[],profile:{name:'',bio:''}};persist();render();alert('Demo data cleared from this browser.')}
+render();
+</script>
+</body></html>
